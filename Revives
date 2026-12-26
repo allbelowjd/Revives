@@ -22,7 +22,7 @@
     'use strict';
 
     const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxkcp47WfCfa5B5vE18DpssAvmZHCwYUfgSvApeE1GW852yBsJz-bFgQGACQQlgXFO8/exec';
-    const STORAGE_KEY_APIKEY = 'qT3gZmj5DPpvp1hz';
+    const STORAGE_KEY_APIKEY = 'goodluck';
 
     let sharedRevivesCache = null;
     let isFetchingRevives = false;
